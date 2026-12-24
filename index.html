@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0c17">
+  <meta name="description" content="Blong Productions, estudio independiente de animación 2D. Cortos animados e historias para ver, leer y jugar.">
+  <title>Blong Productions · Estudio de animación 2D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/orbita.svg">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/newsreader-italic.woff2">
+  <link rel="stylesheet" href="style.css">
+  <script src="stories.js" defer></script>
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 24 24">
+      <path d="M12 0C13.4 9 15 10.6 24 12 15 13.4 13.4 15 12 24 10.6 15 9 13.4 0 12 9 10.6 10.6 9 12 0Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24">
+      <path d="m14.5 5.5 4 4M3 21l5-1L21 7c1-1 0-2-1-3s-2-2-3-1L4 16l-1 5Zm1-5 4 4"/>
+    </symbol>
+    <symbol id="paint" viewBox="0 0 24 24">
+      <path d="M12 3a9 9 0 1 0 0 18c2 0 2.5-1.5 1.4-3s-.5-3.5 1.7-3.5h2A4 4 0 0 0 21 10.4C21 6.5 17.2 3 12 3Z"/>
+      <path d="M7 12v.1M9 8v.1M13 7v.1m4 2v.1" stroke-width="2.6"/>
+    </symbol>
+    <symbol id="film" viewBox="0 0 24 24">
+      <path d="M3 10h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10ZM3 10 2 6a1 1 0 0 1 .8-1L18 2a1 1 0 0 1 1.2.8L20 6.5 3 10Zm3-5.5L9 8.7M12 3.3l3 4.2"/>
+    </symbol>
+    <symbol id="video" viewBox="0 0 24 24">
+      <rect x="1.5" y="4.5" width="21" height="15" rx="4.5"/><path d="M10 9v6l5-3z" stroke-width="1.3" fill="currentColor"/>
+    </symbol>
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6c-3-2-7-2.5-10-1.5v14c3-1 7-.5 10 1.5 3-2 7-2.5 10-1.5v-14c-3-1-7-.5-10 1.5Zm0 0v14"/>
+    </symbol>
+    <symbol id="game" viewBox="0 0 24 24">
+      <path d="M8 5.5h8c3.2 0 4.5 2.5 5 5l1.1 5.8c.6 3.4-2.5 4.7-4.6 2.6l-2.8-3H9.3l-2.8 3c-2.1 2.1-5.2.8-4.6-2.6L3 10.5c.5-2.5 1.8-5 5-5ZM6 11h4M8 9v4M15 12v.1m2.5-2.5v.1"/>
+    </symbol>
+  </svg>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="title">
+      <div class="art" aria-hidden="true">
+        <img class="scene" src="assets/hero.webp" width="1923" height="818" alt="" fetchpriority="high">
+        <img class="scene pencil" src="assets/pencil.webp" width="1922" height="818" alt="" fetchpriority="low">
+        <div class="stars">
+          <svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+        </div>
+      </div>
+      <header class="wrap">
+        <a class="brand" href="#inicio">
+          <img src="assets/blong.svg" width="1800" height="560" alt="Blong Productions">
+          <img src="assets/blong-ink.svg" width="1800" height="560" alt="">
+        </a>
+        <nav>
+          <a href="#formatos" data-en="Formats">Formatos</a>
+          <a href="#estudio" data-en="The studio">El estudio</a>
+          <div class="language" role="group" aria-label="Idioma" data-label-en="Language">
+            <button lang="es" aria-label="Español" aria-pressed="true">ES</button>
+            <button lang="en" aria-label="English" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+      </header>
+
+      <div class="intro wrap">
+        <p class="kicker"><svg class="icon"><use href="#star"/></svg><span data-en="2D animation studio">Estudio de animación 2D</span></p>
+        <h1 id="title"><span data-en="Stories in">Historias en</span> <em data-en="motion.">movimiento.</em></h1>
+        <a class="cta" href="#formatos"><span data-en="Explore formats">Explorar formatos</span><svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="compare wrap">
+        <button aria-pressed="false" id="compare">
+          <svg class="icon"><use href="#pen"/></svg><span data-en="View sketch">Ver boceto</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="wrap formats" id="formatos" aria-labelledby="formats-title">
+      <div class="section-head">
+        <h2 id="formats-title" data-en="Formats">Formatos</h2>
+        <div class="filters" role="group" aria-label="Filtrar formatos" data-label-en="Filter formats">
+          <button data-filter="all" aria-pressed="true" data-en="All">Todos</button>
+          <button data-filter="watch" aria-pressed="false" data-en="Watch">Ver</button>
+          <button data-filter="read" aria-pressed="false" data-en="Read">Leer</button>
+          <button data-filter="play" aria-pressed="false" data-en="Play">Jugar</button>
+        </div>
+      </div>
+      <div class="gallery">
+        <button class="poster" data-type="watch" data-story="station" aria-haspopup="dialog">
+          <img src="assets/station.webp" width="1160" height="653" alt="">
+          <span class="poster-text">
+            <span class="medium"><svg class="icon"><use href="#film"/></svg><span data-en="2D animation">Animación 2D</span></span>
+            <span class="format-name" data-en="Animated shorts">Cortos animados</span>
+          </span>
+          <span class="open-icon"><svg class="icon"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="poster" data-type="watch" data-story="tower" aria-haspopup="dialog">
+          <img src="assets/tower.webp" width="1160" height="653" alt="">
+          <span class="poster-text">
+            <span class="medium"><svg class="icon"><use href="#video"/></svg><span data-en="Episodic fiction">Por episodios</span></span>
+            <span class="format-name" data-en="YouTube stories">Relatos en YouTube</span>
+          </span>
+          <span class="open-icon"><svg class="icon"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="poster" data-type="read" data-story="rain" aria-haspopup="dialog">
+          <img src="assets/rain.webp" width="1160" height="653" alt="">
+          <span class="poster-text">
+            <span class="medium"><svg class="icon"><use href="#book"/></svg><span data-en="Comics">En viñetas</span></span>
+            <span class="format-name" data-en="Graphic novels">Novelas gráficas</span>
+            <span class="excerpt" aria-hidden="true"></span>
+            <span class="read-sample" data-en="Read The Other Vera">Leer La otra Vera</span>
+          </span>
+          <span class="open-icon"><svg class="icon"><use href="#arrow"/></svg></span>
+        </button>
+        <button class="poster" data-type="play" data-story="forest" aria-haspopup="dialog">
+          <img src="assets/forest.webp" width="1160" height="653" alt="">
+          <span class="poster-text">
+            <span class="medium"><svg class="icon"><use href="#game"/></svg><span data-en="Video games">Videojuegos</span></span>
+            <span class="format-name" data-en="Visual novels">Novelas visuales</span>
+            <span class="excerpt" aria-hidden="true"></span>
+            <span class="read-sample" data-en="Play The Last Spark">Jugar La última chispa</span>
+          </span>
+          <span class="open-icon"><svg class="icon"><use href="#arrow"/></svg></span>
+        </button>
+      </div>
+      <p class="caption"><svg class="icon"><use href="#star"/></svg><span data-en="Concept art · Select a format to explore a sample story.">Arte conceptual · Elegí un formato para explorar una historia de muestra.</span></p>
+    </section>
+
+    <section class="wrap studio" id="estudio" aria-labelledby="studio-title">
+      <div class="studio-art" aria-hidden="true">
+        <img src="assets/pencil.webp" alt="" loading="lazy">
+        <img src="assets/hero.webp" alt="" loading="lazy">
+      </div>
+      <div>
+        <p class="kicker"><svg class="icon"><use href="#star"/></svg>Blong Productions</p>
+        <h2 id="studio-title" data-en="The studio">El estudio</h2>
+        <p data-en="We’re an independent 2D animation studio. We’re starting with short films, where a single gesture can tell a whole story.">Somos un estudio independiente de animación 2D. Empezamos por los cortos, donde un solo gesto puede contar una historia entera.</p>
+        <p data-en="Next, we want to tell stories in episodes on YouTube, on the pages of graphic novels and in visual novels where you decide what happens next.">Más adelante queremos contar historias por episodios en YouTube, en las páginas de una novela gráfica y en videojuegos narrativos donde vos elegís qué pasa después.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="signature" href="#inicio"><img src="assets/orbita.svg" width="44" height="44" alt="">Blong Productions</a>
+    <a href="#inicio"><span data-en="Back to top">Volver arriba</span><svg class="icon"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="sample" aria-labelledby="sample-title" aria-describedby="sample-mode">
+    <button class="close" aria-label="Cerrar" data-label-en="Close" autofocus>
+      <svg viewBox="0 0 24 24" class="icon"><path d="m5 5 14 14M19 5 5 19"/></svg>
+    </button>
+    <img class="still" alt="">
+    <div class="sample-text">
+      <p class="medium"><span id="kind"></span> · <span data-en="Concept">Concepto</span></p>
+      <h2 id="sample-title"></h2>
+      <p id="sample-mode"></p>
+      <div class="passage" aria-live="polite" aria-atomic="true">
+        <p class="step"></p>
+        <p class="fragment"></p>
+      </div>
+      <div class="actions"></div>
+    </div>
+  </dialog>
+</body>
+</html>
