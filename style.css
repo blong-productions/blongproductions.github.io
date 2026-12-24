@@ -29,7 +29,7 @@ button,a {font: inherit;color: inherit;padding: 0;border: none;background: none;
   align-items: center;
   position: relative;
   min-height: clamp(600px, 48.5vw, 970px);
-  background: #090b13 url("assets/film/ventana.webp") left 42% / 72% 135% no-repeat;
+  background: #090b13 url("assets/film/ventana.webp?v=97") left 42% / 72% 135% no-repeat;
 }
 .feature::before,.feature::after,.scene,.vera {position: absolute;inset: 0;pointer-events: none}
 .feature::before {

@@ -108,8 +108,8 @@ $("#watch-youtube").addEventListener("click", () => cinema.close());
 const albums = {
   character: [
     ["luz",
-      ["Dos luces, una misma cara", "Probé cómo cambiaba el gesto de Vera al pasar del azul de la habitación al ámbar del pasillo. Conservé sus pecas y sus ojos avellana en ambas luces."],
-      ["Two lights, one face", "I explored how Vera’s expression changed between the cool blue bedroom and the amber hallway. I kept her freckles and hazel eyes consistent in both."]],
+      ["Dos luces, una misma cara", "Probé cómo cambiaba el gesto de Vera al pasar del azul de la habitación al ámbar del pasillo. Conservé sus pecas y sus ojos violetas en ambas luces."],
+      ["Two lights, one face", "I explored how Vera’s expression changed between the cool blue bedroom and the amber hallway. I kept her freckles and violet eyes consistent in both."]],
     ["vistas",
       ["Vera de cuerpo entero", "El pelo cobrizo, la remera verde y los pies descalzos definen su silueta desde cada ángulo."],
       ["Vera from every angle", "Copper hair, a green shirt and bare feet define her silhouette from every angle."]],
@@ -138,7 +138,7 @@ function slide(n) {
   currentSlide = (n + slides.length) % slides.length;
   const item = slides[currentSlide];
   const [title, copy] = item[lang === "es" ? 1 : 2];
-  $("#sheet").src = "assets/film/" + item[0] + ".webp";
+  $("#sheet").src = "assets/film/" + item[0] + ".webp?v=97";
   $("#sheet").alt = title;
   $(".caption b").textContent = title;
   $(".caption p").textContent = copy;
